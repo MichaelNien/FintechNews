@@ -15,6 +15,7 @@ module.exports = {
         collapsable: false,
         sidebarDepth: 1,
         children: [
+			['/2026/2026_52.md', '52'],
 			['/2026/2026_51.md', '51'],
 			['/2026/2026_50.md', '50'],
 			['/2026/2026_49.md', '49'],
